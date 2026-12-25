@@ -1,0 +1,9 @@
+{
+  "name": "Health Micro-Insights — WHO Growth Toolkit",
+  "short_name": "WHO Growth",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F4F7FB",
+  "theme_color": "#2563EB",
+  "description": "100% browser-local WHO 0-19y Pediatric Growth & Primary Care Clinical Toolkit (TR / EN / FI)."
+}

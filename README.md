@@ -58,7 +58,15 @@ medtoai-growth-toolkit/
 └── HealthMicroInsights.spec     # PyInstaller spec (bundles offline WHO JSON tables)
 ```
 
-## Quick Start (Windows)
+## Live Web App (No Install — 100% Browser-Local)
+
+Try directly in any browser (PC, Mac, tablet, or phone) without downloading an `.exe` or installing Python:
+**https://medtoai.github.io/medtoai-growth-toolkit/**
+
+- All WHO LMS calculations run **100% locally in your browser** — zero data is sent to any server.
+- Supports **TR / EN / FI**, visual Z-score chart, one-click AHBS summary copy, and first-launch license/medical disclaimer consent.
+
+## Quick Start (Windows Desktop)
 
 ### Option 1 — One-click launch
 

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2563EB" />
+  <title>Health Micro-Insights — WHO Growth Toolkit</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="appRoot" class="app-shell">
+    <header class="app-header">
+      <div>
+        <h1 class="app-title" id="hdrTitle">Health Micro-Insights</h1>
+        <p class="app-sub" id="hdrSub"></p>
+      </div>
+      <div class="header-controls">
+        <button type="button" class="btn-secondary" id="btnSources"></button>
+        <select id="langSelect" class="lang-select" aria-label="Language">
+          <option value="TR">TR</option>
+          <option value="EN">EN</option>
+          <option value="FI">FI</option>
+        </select>
+      </div>
+    </header>
+
+    <nav class="tabs" role="tablist">
+      <button type="button" class="tab-btn active" data-tab="pediatric" id="tabBtnPediatric"></button>
+      <button type="button" class="tab-btn" data-tab="bmi" id="tabBtnBmi"></button>
+      <button type="button" class="tab-btn" data-tab="sleep" id="tabBtnSleep"></button>
+      <button type="button" class="tab-btn" data-tab="water" id="tabBtnWater"></button>
+    </nav>
+
+    <!-- 1. PEDIATRIC GROWTH TAB -->
+    <section id="tab-pediatric" class="tab-panel active">
+      <div class="grid-2">
+        <div class="card">
+          <h2 class="card-title" id="pedSecBasic"></h2>
+          <div id="pedError" class="error-box hidden"></div>
+
+          <div class="form-grid">
+            <div class="field full">
+              <label id="pedLblSex"></label>
+              <div class="radio-row">
+                <label><input type="radio" name="pedSex" value="M" checked /> <span id="pedSexM"></span></label>
+                <label><input type="radio" name="pedSex" value="F" /> <span id="pedSexF"></span></label>
+              </div>
+            </div>
+
+            <div class="field full">
+              <label id="pedLblAgeMode"></label>
+              <div class="radio-row">
+                <label><input type="radio" name="pedAgeMode" value="ym" checked /> <span id="pedModeYm"></span></label>
+                <label><input type="radio" name="pedAgeMode" value="dob" /> <span id="pedModeDob"></span></label>
+              </div>
+            </div>
+
+            <div class="field" id="pedWrapYears">
+              <label for="pedYears" id="pedLblYears"></label>
+              <input type="text" id="pedYears" inputmode="decimal" placeholder="0" />
+            </div>
+            <div class="field" id="pedWrapMonths">
+              <label for="pedMonths" id="pedLblMonths"></label>
+              <input type="text" id="pedMonths" inputmode="decimal" placeholder="0" />
+            </div>
+
+            <div class="field full hidden" id="pedWrapDob">
+              <label for="pedDob" id="pedLblDob"></label>
+              <input type="date" id="pedDob" />
+            </div>
+
+            <div class="field">
+              <label for="pedHeight" id="pedLblHeight"></label>
+              <input type="text" id="pedHeight" inputmode="decimal" placeholder="110.5" />
+            </div>
+            <div class="field">
+              <label for="pedWeight" id="pedLblWeight"></label>
+              <input type="text" id="pedWeight" inputmode="decimal" placeholder="18.2" />
+            </div>
+
+            <div class="field full">
+              <label for="pedPos" id="pedLblPos"></label>
+              <select id="pedPos">
+                <option value="auto" id="pedPosAuto"></option>
+                <option value="lying" id="pedPosLying"></option>
+                <option value="standing" id="pedPosStanding"></option>
+              </select>
+            </div>
+          </div>
+
+          <details class="optional-box">
+            <summary id="pedSecOptional"></summary>
+            <div class="form-grid">
+              <div class="field">
+                <label for="pedHc" id="pedLblHc"></label>
+                <input type="text" id="pedHc" inputmode="decimal" />
+              </div>
+              <div class="field">
+                <label for="pedGa" id="pedLblGa"></label>
+                <input type="text" id="pedGa" inputmode="decimal" />
+              </div>
+              <div class="field">
+                <label for="pedMother" id="pedLblMother"></label>
+                <input type="text" id="pedMother" inputmode="decimal" />
+              </div>
+              <div class="field">
+                <label for="pedFather" id="pedLblFather"></label>
+                <input type="text" id="pedFather" inputmode="decimal" />
+              </div>
+              <div class="field">
+                <label for="pedPrevH" id="pedLblPrevH"></label>
+                <input type="text" id="pedPrevH" inputmode="decimal" />
+              </div>
+              <div class="field">
+                <label for="pedPrevM" id="pedLblPrevM"></label>
+                <input type="text" id="pedPrevM" inputmode="decimal" />
+              </div>
+            </div>
+          </details>
+
+          <div class="actions-row">
+            <button type="button" class="btn-primary" id="btnPedCalc"></button>
+            <button type="button" class="btn-secondary" id="btnPedClear"></button>
+            <button type="button" class="btn-secondary hidden" id="btnPedCopy"></button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 class="card-title">
+            <span id="pedResultTitle"></span>
+            <span id="pedBadge" class="badge hidden"></span>
+          </h2>
+          <div id="pedChart" class="zchart hidden"></div>
+          <pre id="pedReport" class="report-pre"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ADULT BMI TAB -->
+    <section id="tab-bmi" class="tab-panel">
+      <div class="grid-2">
+        <div class="card">
+          <h2 class="card-title" id="bmiInputsTitle"></h2>
+          <div id="bmiError" class="error-box hidden"></div>
+          <div class="form-grid">
+            <div class="field">
+              <label for="bmiHeight" id="lblBmiHeight"></label>
+              <input type="text" id="bmiHeight" inputmode="decimal" placeholder="175" />
+            </div>
+            <div class="field">
+              <label for="bmiWeight" id="lblBmiWeight"></label>
+              <input type="text" id="bmiWeight" inputmode="decimal" placeholder="72.5" />
+            </div>
+          </div>
+          <div class="actions-row">
+            <button type="button" class="btn-primary" id="btnBmiCalc"></button>
+            <button type="button" class="btn-secondary" id="btnBmiClear"></button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 class="card-title">
+            <span id="bmiResultTitle"></span>
+            <span id="bmiBadge" class="badge hidden"></span>
+          </h2>
+          <pre id="bmiReport" class="report-pre"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SLEEP TAB -->
+    <section id="tab-sleep" class="tab-panel">
+      <div class="grid-2">
+        <div class="card">
+          <h2 class="card-title" id="sleepInputsTitle"></h2>
+          <div id="sleepError" class="error-box hidden"></div>
+          <div class="form-grid">
+            <div class="field full">
+              <label for="sleepHours" id="lblSleepHours"></label>
+              <input type="text" id="sleepHours" inputmode="decimal" placeholder="7.5" />
+            </div>
+          </div>
+          <div class="actions-row">
+            <button type="button" class="btn-primary" id="btnSleepCalc"></button>
+            <button type="button" class="btn-secondary" id="btnSleepClear"></button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 class="card-title">
+            <span id="sleepResultTitle"></span>
+            <span id="sleepBadge" class="badge hidden"></span>
+          </h2>
+          <pre id="sleepReport" class="report-pre"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. WATER TAB -->
+    <section id="tab-water" class="tab-panel">
+      <div class="grid-2">
+        <div class="card">
+          <h2 class="card-title" id="waterInputsTitle"></h2>
+          <div id="waterError" class="error-box hidden"></div>
+          <div class="form-grid">
+            <div class="field full">
+              <label for="waterWeight" id="lblWaterWeight"></label>
+              <input type="text" id="waterWeight" inputmode="decimal" placeholder="70" />
+            </div>
+          </div>
+          <div class="actions-row">
+            <button type="button" class="btn-primary" id="btnWaterCalc"></button>
+            <button type="button" class="btn-secondary" id="btnWaterClear"></button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 class="card-title">
+            <span id="waterResultTitle"></span>
+            <span id="waterBadge" class="badge hidden"></span>
+          </h2>
+          <pre id="waterReport" class="report-pre"></pre>
+        </div>
+      </div>
+    </section>
+
+    <div class="legal-banner" id="legalBanner"></div>
+
+    <footer class="app-footer">
+      <span id="footerTip"></span>
+      <span>
+        © 2026 Mehmet Said Gözel (<a href="https://github.com/medtoai/medtoai-growth-toolkit" target="_blank" rel="noopener">@medtoai</a>) • v0.4.1 (Web)
+      </span>
+    </footer>
+  </div>
+
+  <!-- FIRST-LAUNCH CLICKWRAP CONSENT MODAL -->
+  <div id="consentModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h2 id="consentTitle"></h2>
+        <select id="consentLangSelect" class="lang-select" aria-label="Language">
+          <option value="TR">TR</option>
+          <option value="EN">EN</option>
+          <option value="FI">FI</option>
+        </select>
+      </div>
+      <div id="consentBanner" class="modal-banner"></div>
+      <div id="consentBody" class="modal-body"></div>
+      <label class="consent-check">
+        <input type="checkbox" id="consentCheck" />
+        <span id="consentCheckLabel"></span>
+      </label>
+      <div class="modal-actions">
+        <button type="button" class="btn-secondary" id="btnConsentDecline"></button>
+        <button type="button" class="btn-primary" id="btnConsentAccept" disabled></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- DATA PROVENANCE & LEGAL MODAL -->
+  <div id="provModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h2 id="provTitle"></h2>
+        <button type="button" class="btn-secondary" id="btnProvClose">OK</button>
+      </div>
+      <div id="provBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
