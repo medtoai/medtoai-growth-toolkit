@@ -1,0 +1,260 @@
+NON-COMMERCIAL, NO-DERIVATIVES SOFTWARE LICENSE (ALL RIGHTS RESERVED)
+TİCARİ OLMAYAN, DEĞİŞTİRİLEMEZ YAZILIM LİSANSI (TÜM HAKLARI SAKLIDIR)
+EI-KAUPALLINEN, MUUTTAMATON OHJELMISTOLISENSSI (KAIKKI OIKEUDET PIDÄTETÄÄN)
+
+Languages / Diller / Kielet: English (EN) | Türkçe (TR) | Suomi (FI)
+
+================================================================================
+ENGLISH VERSION (EN)
+================================================================================
+
+NON-COMMERCIAL, NO-DERIVATIVES SOFTWARE LICENSE (ALL RIGHTS RESERVED)
+
+Copyright (c) 2026 Mehmet Said Gözel (@medtoai). All Rights Reserved.
+
+This Software and its associated documentation, binaries, and (where made
+publicly accessible) source code (collectively, the "Software") are licensed,
+not sold, to you ("User") by the copyright holder ("Licensor") strictly under
+the terms below. By downloading, viewing, installing, or running the Software,
+you agree to be bound by this License.
+
+1. PERMITTED USE (LIMITED LICENSE)
+Licensor grants you a limited, free, non-exclusive, non-transferable,
+revocable license to download, view (if source code is published), and run
+unmodified copies of the Software strictly for personal, educational,
+academic, or non-commercial evaluation purposes.
+
+2. RESTRICTIONS (NO MODIFICATION, NO REDISTRIBUTION, NO COMMERCIAL USE)
+Without prior written permission from the Licensor, you may NOT:
+(a) Modify, adapt, alter, translate, or create derivative works based on the
+    Software, in whole or in part. All official updates, patches, and new
+    releases remain exclusively under the control of the Licensor.
+(b) Redistribute, republish, mirror, upload, share, rent, lease, lend, sell,
+    or sublicense the Software or any portion of it to third parties.
+(c) Decompile, disassemble, or reverse engineer the Software, except strictly
+    to the extent expressly permitted by mandatory applicable law.
+(d) Use the Software for any direct or indirect commercial, revenue-generating,
+    or organizational production purpose — including, without limitation, paid
+    services, SaaS, commercial product integration, paid consulting, or
+    clinical/hospital production use.
+(e) Remove, obscure, or alter any copyright notices, license terms, or medical
+    disclaimers included in the Software or its documentation.
+
+3. COMMERCIAL LICENSING & PERMISSIONS
+Any commercial, institutional, or custom use requires a separate written
+agreement with the Licensor. For licensing inquiries, please contact the
+Licensor directly via GitHub (@medtoai).
+
+4. NO PERSONAL OR REAL PATIENT DATA
+This Software is not intended to process real personal health data. Users must
+not enter real patient names, national identification numbers, or personally
+identifiable health information into the Software.
+
+5. THIRD-PARTY COMPONENTS
+This License applies solely to the Software authored by the Licensor. Any
+third-party libraries, frameworks, or dependencies bundled with or used by the
+Software remain governed by their respective licenses.
+
+6. TERMINATION
+Your rights under this License terminate automatically without notice if you
+fail to comply with any of its terms. Upon termination, you must cease all use
+and delete all copies of the Software in your possession.
+
+7. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED
+"AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, ACCURACY, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+LICENSOR BE LIABLE FOR ANY CLAIM, DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES, OR ANY OTHER LIABILITY (WHETHER IN AN
+ACTION OF CONTRACT, TORT, NEGLIGENCE, OR OTHERWISE) ARISING FROM, OUT OF, OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR INABILITY TO USE THE SOFTWARE.
+
+---
+
+MEDICAL DISCLAIMER (TIBBİ SORUMLULUK REDDİ / LÄÄKETIETEELLINEN VASTUUVAPAUSLAUSEKE):
+This Software is provided strictly for educational, informational, and
+evaluation purposes. It is NOT a medical device (not certified or approved
+under EU MDR, FDA, TİTCK, or any other medical device regulatory framework)
+and does NOT provide medical advice, clinical decision support, diagnosis,
+prognosis, or treatment. It must NOT be used for real-world clinical care or
+patient management. All clinical decisions, diagnoses, treatments, and
+referrals remain the sole responsibility of a licensed healthcare professional.
+To the fullest extent permitted by law, the Licensor accepts no liability for
+any direct or indirect harm, injury, or loss arising from the use or misuse of
+this Software.
+
+
+================================================================================
+TÜRKÇE SÜRÜM (TR)
+================================================================================
+
+TİCARİ OLMAYAN, DEĞİŞTİRİLEMEZ YAZILIM LİSANSI (TÜM HAKLARI SAKLIDIR)
+
+Telif Hakkı (c) 2026 Mehmet Said Gözel (@medtoai). Tüm Hakları Saklıdır.
+
+Bu yazılım ve ilgili dokümantasyon, çalıştırılabilir dosyalar ve (kamuya açık
+paylaşıldığı ölçüde) kaynak kodları (birlikte "Yazılım"), telif hakkı sahibi
+("Lisans Veren") tarafından size ("Kullanıcı") satılmamakta, yalnızca aşağıdaki
+koşullarla sınırlı olarak lisanslanmaktadır. Yazılımı indirerek, inceleyerek,
+kurarak veya çalıştırarak bu Lisans koşullarını kabul etmiş sayılırsınız.
+
+1. İZİN VERİLEN KULLANIM (SINIRLI LİSANS)
+Lisans Veren size; Yazılımın değiştirilmemiş kopyalarını yalnızca kişisel,
+eğitimsel, akademik veya ticari olmayan değerlendirme/deneme amaçlarıyla
+indirme, inceleme (kaynak kod paylaşılmışsa) ve çalıştırma konusunda sınırlı,
+ücretsiz, münhasır olmayan, devredilemez ve geri alınabilir bir kullanım izni
+vermektedir.
+
+2. KISITLAMALAR (DEĞİŞİKLİK, YENİDEN DAĞITIM VE TİCARİ KULLANIM YASAĞI)
+Lisans Veren'in önceden alınmış yazılı izni olmaksızın şunları YAPAMAZSINIZ:
+(a) Yazılımı kısmen veya tamamen değiştirmek, uyarlamak, düzenlemek, tercüme
+    etmek veya Yazılımdan türev eser/sürüm oluşturmak. Tüm resmi güncellemeler,
+    yamalar ve yeni sürümler münhasıran Lisans Veren'e aittir.
+(b) Yazılımı veya herhangi bir bölümünü üçüncü kişilere yeniden dağıtmak, başka
+    platformlarda yayımlamak, kopyalayarak paylaşmak, kiralamak, ödünç vermek,
+    satmak veya alt lisanslamak.
+(c) Uygulanabilir emredici hukuk kurallarının açıkça izin verdiği sınırlar
+    dışında, Yazılımı tersine mühendisliğe tabi tutmak, kaynak koda dönüştürmek
+    (decompile) veya parçalarına ayırmak.
+(d) Yazılımı doğrudan veya dolaylı herhangi bir ticari, gelir getirici ya da
+    kurumsal üretim amacıyla —ücretli hizmetler, SaaS, ticari ürüne entegrasyon,
+    ücretli danışmanlık veya klinik/hastane üretim ortamındaki kullanımlar dahil
+    ancak bunlarla sınırlı olmamak üzere— kullanmak.
+(e) Yazılımda veya dokümantasyonunda yer alan telif hakkı bildirimlerini, lisans
+    koşullarını ya da tıbbi sorumluluk reddi metinlerini kaldırmak veya
+    değiştirmek.
+
+3. TİCARİ LİSANSLAMA VE İZİN TALEPLERİ
+Her türlü ticari, kurumsal veya özel kullanım, Lisans Veren ile yapılacak ayrı
+bir yazılı anlaşmaya tabidir. Ticari lisans talepleri için doğrudan GitHub
+(@medtoai) üzerinden Lisans Veren ile iletişime geçiniz.
+
+4. KİŞİSEL VE GERÇEK HASTA VERİSİ YASAĞI
+Bu Yazılım gerçek kişisel sağlık verilerinin işlenmesi için tasarlanmamıştır.
+Kullanıcılar Yazılıma gerçek hasta adı, kimlik numarası veya kişiyi
+tanımlayabilecek gerçek sağlık verileri girmemelidir.
+
+5. ÜÇÜNCÜ PARTİ BİLEŞENLER
+Bu Lisans yalnızca Lisans Veren tarafından oluşturulan Yazılım için geçerlidir.
+Yazılımla birlikte paketlenen veya kullanılan üçüncü parti kütüphaneler ve
+bağımlılıklar kendi lisans koşullarına tabidir.
+
+6. LİSANSIN SONA ERMESİ
+Bu Lisans koşullarından herhangi birine uymamanız halinde kullanım haklarınız
+bildirime gerek kalmaksızın kendiliğinden sona erer. Bu durumda Yazılımı
+kullanmayı derhal bırakmalı ve elinizdeki tüm kopyaları silmelisiniz.
+
+7. GARANTİ REDDİ VE SORUMLULUK SINIRLAMASI
+UYGULANABİLİR HUKUKUN İZİN VERDİĞİ AZAMİ ÖLÇÜDE, YAZILIM "OLDUĞU GİBİ" VE
+"MEVCUT HALİYLE", AÇIK VEYA ZIMNİ HİÇBİR GARANTİ VERİLMEKSİZİN —SATILABİLİRLİK,
+BELİRLİ BİR AMACA UYGUNLUK, DOĞRULUK VE İHLAL ETMEME GARANTİLERİ DAHİL ANCAK
+BUNLARLA SINIRLI OLMAMAK ÜZERE— SUNULMAKTADIR. LİSANS VEREN HİÇBİR DURUMDA,
+YAZILIMDAN, KULLANIMINDAN VEYA KULLANILAMAMASINDAN KAYNAKLANAN DOĞRUDAN,
+DOLAYLI, ARIZİ, ÖZEL VEYA SONUÇSAL HİÇBİR ZARAR, İDDİA YA DA YÜKÜMLÜLÜKTEN
+—SÖZLEŞME, HAKSIZ FİİL, İHMAL VEYA BAŞKA BİR HUKUKİ GEREKÇEYLE— SORUMLU
+TUTULAMAZ.
+
+---
+
+TIBBİ SORUMLULUK REDDİ (MEDICAL DISCLAIMER):
+Bu Yazılım yalnızca eğitim, bilgilendirme ve değerlendirme amaçlı sunulmaktadır.
+Tıbbi cihaz DEĞİLDİR (AB MDR, FDA, TİTCK veya diğer herhangi bir tıbbi cihaz
+düzenlemesi kapsamında sertifikalandırılmamış ve onaylanmamıştır) ve tıbbi
+tavsiye, klinik karar desteği, teşhis, prognoz veya tedavi sağlamaz. Gerçek
+klinik bakım veya hasta yönetimi amacıyla KULLANILAMAZ. Tüm klinik kararlar,
+teşhisler, tedaviler ve sevkler yalnızca lisanslı sağlık profesyonelinin
+sorumluluğundadır. Yasaların izin verdiği azami ölçüde, Lisans Veren bu
+Yazılımın kullanımından veya hatalı kullanımından kaynaklanan doğrudan ya da
+dolaylı hiçbir zarar, yaralanma veya kayıptan sorumlu tutulamaz.
+
+
+================================================================================
+SUOMENKIELINEN VERSIO (FI)
+================================================================================
+
+EI-KAUPALLINEN, MUUTTAMATON OHJELMISTOLISENSSI (KAIKKI OIKEUDET PIDÄTETÄÄN)
+
+Tekijänoikeus (c) 2026 Mehmet Said Gözel (@medtoai). Kaikki oikeudet pidätetään.
+
+Tämä ohjelmisto ja siihen liittyvä dokumentaatio, suoritettavat tiedostot sekä
+(siltä osin kuin ne on julkaistu) lähdekoodi (yhdessä "Ohjelmisto") lisensoidaan,
+ei myydä, sinulle ("Käyttäjä") tekijänoikeuden haltijan ("Lisenssinantaja")
+toimesta yksinomaan alla olevien ehtojen mukaisesti. Lataamalla, tarkastelemalla,
+asentamalla tai suorittamalla Ohjelmiston sitoudut noudattamaan tätä Lisenssiä.
+
+1. SALLITTU KÄYTTÖ (RAJOITETTU LISENSSI)
+Lisenssinantaja myöntää sinulle rajoitetun, maksuttoman, ei-yksinoikeudellisen,
+siirtokelvottoman ja peruutettavissa olevan luvan ladata, tarkastella (jos
+lähdekoodi on julkaistu) ja suorittaa muuttamattomia kopioita Ohjelmistosta
+yksinomaan henkilökohtaiseen, koulutukselliseen, akateemiseen tai
+ei-kaupalliseen arviointi- ja kokeilukäyttöön.
+
+2. RAJOITUKSET (EI MUOKKAUSTA, EI UUDELLEENJAKELUA, EI KAUPALLISTA KÄYTTÖÄ)
+Ilman Lisenssinantajan etukäteen antamaa kirjallista lupaa ET SAA:
+(a) Muokata, sovittaa, muuttaa, kääntää tai luoda johdannaisteoksia Ohjelmistosta
+    kokonaan tai osittain. Kaikki viralliset päivitykset, korjaukset ja uudet
+    julkaisut pysyvät yksinomaan Lisenssinantajan hallinnassa.
+(b) Jakaa edelleen, julkaista uudelleen, peilata, ladata muille alustoille,
+    jakaa, vuokrata, liisata, lainata, myydä tai alilisensoida Ohjelmistoa tai
+    mitään sen osaa kolmansille osapuolille.
+(c) Purkaa lähdekoodiksi (decompile), purkaa konekielestä (disassemble) tai
+    takaisinmallintaa Ohjelmistoa, lukuun ottamatta siltä osin kuin sovellettava
+    pakottava lainsäädäntö sen nimenomaisesti sallii.
+(d) Käyttää Ohjelmistoa mihinkään suoraan tai epäsuoraan kaupalliseen,
+    tulonhankkimis- tai organisaation tuotantotarkoitukseen — mukaan lukien
+    rajoituksetta maksulliset palvelut, SaaS-palvelut, kaupalliseen tuotteeseen
+    integrointi, maksullinen konsultointi tai kliininen/sairaalaympäristön
+    tuotantokäyttö.
+(e) Poistaa, peittää tai muuttaa mitään Ohjelmistoon tai sen dokumentaatioon
+    sisältyviä tekijänoikeusilmoituksia, lisenssiehtoja tai lääketieteellisiä
+    vastuuvapauslausekkeita.
+
+3. KAUPALLINEN LISENSOINTI JA LUVAT
+Kaikki kaupallinen, institutionaalinen tai räätälöity käyttö edellyttää erillistä
+kirjallista sopimusta Lisenssinantajan kanssa. Lisenssitiedusteluissa ota
+yhteyttä suoraan Lisenssinantajaan GitHubin kautta (@medtoai).
+
+4. HENKILÖ- JA TODELLISTEN POTILASTIETOJEN KIELTO
+Tätä Ohjelmistoa ei ole tarkoitettu todellisten henkilökohtaisten
+terveystietojen käsittelyyn. Käyttäjät eivät saa syöttää Ohjelmistoon
+todellisten potilaiden nimiä, henkilötunnuksia tai muita henkilökohtaisesti
+tunnistettavia terveystietoja.
+
+5. KOLMANNEN OSAPUOLEN KOMPONENTIT
+Tämä Lisenssi koskee yksinomaan Lisenssinantajan laatimaa Ohjelmistoa. Kaikki
+Ohjelmiston mukana toimitettavat tai sen käyttämät kolmannen osapuolen kirjastot,
+ohjelmistokehykset ja riippuvuudet ovat omien lisenssiehtojensa alaisia.
+
+6. LISENSSIN PÄÄTTYMINEN
+Tämän Lisenssin mukaiset oikeutesi päättyvät automaattisesti ilman erillistä
+ilmoitusta, jos rikot jotakin sen ehdoista. Lisenssin päättyessä sinun on
+välittömästi lopetettava Ohjelmiston käyttö ja poistettava kaikki hallussasi
+olevat kopiot Ohjelmistosta.
+
+7. TAKUUN VASTUUVAPAUS JA VASTUUNRAJOITUS
+SOVELLETTAVAN LAIN SALLIMASSA ENIMMÄISLAAJUUDESSA OHJELMISTO TARJOTAAN
+"SELLAISENAAN" ("AS IS") JA "SAATAVILLA OLEVAN MUKAISESTI" ("AS AVAILABLE"),
+ILMAN MINKÄÄNLAISTA NIMENOMAISTA TAI KONKLUDENTTISTA TAKUUTA, MUKAAN LUKIEN
+MUTTA EI RAJOITTUEN TAKUUT KAUPALLISESTA HYÖDYNNETTÄVYYDESTÄ, SOPIVUUDESTA
+TIETTYYN TARKOITUKSEEN, TARKKUUDESTA JA OIKEUKSIEN LOUKKAAMATTOMUUDESTA.
+LISENSSINANTAJA EI MISSÄÄN TAPAUKSESSA OLE VASTUUSSA MISTÄÄN VAATIMUKSISTA TAI
+SUORISTA, EPÄSUORISTA, SATUNNAISISTA, ERITYISISTÄ, RANGAISTUSLUONTEISISTA TAI
+VÄLILLISISTÄ VAHINGOISTA TAI MUUSTA VASTUUSTA (PERUSTUIPA SE SOPIMUKSEEN,
+SOPIMUKSEN ULKOPUOLISEEN VAHINGONKORVAUSVASTUUSEEN, HUOLIMATTOMUUTEEN TAI
+MUUHUN OIKEUSPERUSTEESEEN), JOTKA JOHTUVAT OHJELMISTOSTA, SEN KÄYTÖSTÄ TAI
+KYVYTTÖMYYDESTÄ KÄYTTÄÄ SITÄ.
+
+---
+
+LÄÄKETIETEELLINEN VASTUUVAPAUSLAUSEKE (MEDICAL DISCLAIMER):
+Tämä Ohjelmisto tarjotaan yksinomaan koulutus-, tiedotus- ja arviointitarkoituksiin.
+Se EI ole lääkinnällinen laite (ei sertifioitu tai hyväksytty EU:n MDR-asetuksen,
+FDA:n, TİTCK:n tai minkään muun lääkinnällisiä laitteita koskevan sääntelykehyksen
+mukaisesti) eikä tarjoa lääketieteellistä neuvontaa, kliinistä päätöksenteon tukea,
+diagnoosia, ennustetta tai hoitoa. Sitä EI SAA käyttää todellisessa kliinisessä
+hoidossa tai potilaan hoidon hallinnassa. Kaikki kliiniset päätökset, diagnoosit,
+hoidot ja lähetteet ovat yksinomaan laillistetun terveydenhuollon ammattihenkilön
+vastuulla. Lain sallimassa enimmäislaajuudessa Lisenssinantaja ei ota minkäänlaista
+vastuuta mistään suorasta tai epäsuorasta haitasta, vammasta tai menetyksestä, joka
+johtuu tämän Ohjelmiston käytöstä tai väärinkäytöstä.

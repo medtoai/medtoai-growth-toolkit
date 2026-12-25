@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# PyInstaller build outputs (upload EXE files to GitHub Releases instead)
+build/
+dist/
+*.exe
+*.zip
+
+# OS & editor artifacts
+*Zone.Identifier
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
